@@ -1,6 +1,6 @@
 {
   "name": "@iflow-mcp/21st-dev-magic",
-  "version": "0.1.1-beta.1",
+  "version": "0.1.1",
   "type": "module",
   "description": "Magic MCP UI builder by 21st.dev",
   "homepage": "https://21st.dev/magic",
